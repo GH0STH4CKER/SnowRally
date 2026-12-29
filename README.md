@@ -1,43 +1,50 @@
-# Snow Rally
+# ❄️ Snow Rally 🏁
 
-Snow Rally is a browser-based 3D rally game set across four snowy and alpine
-tracks. Choose a car, race three laps, drift to refill nitro, and switch between
-chase, hood, bumper, and driver camera views.
+**Pick your car. Find the racing line. Own the mountain.**
 
-## Features
+Snow Rally is a browser-based 3D racer with snowy circuits, drift-friendly
+handling, and a nitro boost. Race solo, challenge the AI, or go head-to-head in
+local split-screen.
 
-- Four circuits: Alpine Circuit, Mountain Pass, Frozen Canyon, and Forest Sprint.
-- Four cars with distinct handling, speed, grip, drift, and nitro characteristics.
-- Single-player, AI opponent, and local two-player modes.
-- Keyboard and touch controls, lap timing, best-lap records, a minimap, and
-  synthesized engine and surface sounds.
-- Responsive garage and race HUD, including multiple camera perspectives.
+> 🎮 **Play:** [Open Snow Rally](https://gh0sth4cker.github.io/SnowRally/)
+> *(The game is served with GitHub Pages; Pages must be enabled for this link to work.)*
 
-## Play
+## 🏔️ Four tracks, four rides
 
-Open [the GitHub Pages site](https://gh0sth4cker.github.io/SnowRally/) after
-Pages has finished deploying. The game loads Three.js and fonts from CDNs, so
-an internet connection is required.
+- 🏎️ Choose from **four cars**, each with its own speed, grip, drift, and nitro stats.
+- 🗺️ Race **Alpine Circuit**, **Mountain Pass**, **Frozen Canyon**, or **Forest Sprint**.
+- 🧊 Slide over icy patches, catch air off jumps, and build nitro with clean drifts.
+- 🥇 Chase your best lap—or race an AI rival or a second local player.
 
-## Controls
+## 🎮 Take the wheel
 
-**Player 1:** W/A/S/D to accelerate, steer, and brake; Space or E for handbrake;
-Left Shift for nitro; C to change camera; R to restart; Escape to pause.
+| Action | Player 1 | Player 2 |
+| --- | --- | --- |
+| Accelerate / steer / brake | W / A,D / S | ↑ / ←,→ / ↓ |
+| Handbrake | Space or E | Enter |
+| Nitro | Left Shift | Right Shift |
+| Change camera | C | `/` |
+| Restart / pause | R / Escape | — |
 
-**Player 2:** Arrow keys to accelerate, steer, and brake; Enter for handbrake;
-Right Shift for nitro; `/` to change camera.
+📱 On phones and tablets, use the on-screen driving controls. The garage supports
+touch gestures for rotating and zooming the car preview.
 
-On touch devices, use the on-screen controls.
+## ✨ In the garage
 
-## Implementation
+Switch between chase, hood, bumper, and cockpit views; pick a track and car;
+adjust sound; and choose solo, AI, or two-player mode. The race HUD includes a
+minimap, lap timer, best-lap record, speed, gear, and nitro meter.
 
-The game is a single-page HTML application. It uses Three.js 0.170.0 for the
-WebGL scene, procedural track and scenery generation, vehicle models, lighting,
-shadows, and post-processing. Car and snow assets can optionally be configured
-in the `ASSETS` object in `index.html`; built-in geometry and textures provide
-fallbacks. No build step is required.
+## 🧰 Under the hood
 
-## Created with
+The game is a single-page HTML app using **Three.js 0.170.0** for its 3D scene,
+procedural tracks and scenery, lighting, shadows, and post-processing. It uses
+Web Audio for synthesized engine and surface sounds. Optional models and snow
+textures can be set in the `ASSETS` object; built-in geometry and textures are
+the fallback. No build step is needed. An internet connection is required to
+load Three.js and the font from their CDNs.
 
-Made with Claude Sonnet 5.6 free tier through an iterative series of prompts
-that refined the game, rather than a single prompt.
+## 🤖 Made with
+
+Made with **Claude Sonnet 5.6 free tier** through a series of iterative prompts
+that refined the game—not a single prompt.
