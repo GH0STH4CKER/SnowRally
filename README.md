@@ -6,8 +6,7 @@ Snow Rally is a browser-based 3D racer with snowy circuits, drift-friendly
 handling, and a nitro boost. Race solo, challenge the AI, or go head-to-head in
 local split-screen.
 
-> 🎮 **Play:** [Open Snow Rally](https://gh0sth4cker.github.io/SnowRally/)
-> *(The game is served with GitHub Pages; Pages must be enabled for this link to work.)*
+> 🎮 **Play now:** [snowrally3d.vercel.app](https://snowrally3d.vercel.app/)
 
 ## 🏔️ Four tracks, four rides
 
